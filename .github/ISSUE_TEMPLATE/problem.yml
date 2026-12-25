@@ -1,0 +1,23 @@
+name: Report a problem / Сообщить о проблеме / דיווח על בעיה
+description: Something in Eat does not work
+title: "Problem: "
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: "This page is public. Please do not add your diary, weight or health details. / Эта страница открыта всем: не пишите сюда дневник, вес и сведения о здоровье. / הדף הזה פתוח לכולם: נא לא לצרף יומן, משקל או מידע רפואי."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened / Что случилось / מה קרה
+    validations:
+      required: true
+  - type: textarea
+    id: doing
+    attributes:
+      label: What you were doing / Что вы делали / מה עשיתם
+  - type: textarea
+    id: report
+    attributes:
+      label: App report / Отчёт приложения / הדוח של האפליקציה
+      description: In the error window, "Copy Report".
