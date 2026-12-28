@@ -5,6 +5,12 @@
   const keep = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch { return null; } };
   root.classList.add('js');
 
+  // Приложение для устройства читателя; на другом компьютере остаются обе кнопки.
+  // Большой планшет Android называет себя компьютером с Linux, его выдаёт палец вместо мыши.
+  const ua = navigator.userAgent, pad = /Linux/.test(ua) && navigator.maxTouchPoints > 1 && matchMedia('(hover: none)').matches;
+  const mine = /Android/i.test(ua) || pad ? 'android' : /iPhone|iPad|iPod|Macintosh/.test(ua) ? 'apple' : '';
+  if (mine) $$('[data-for]').forEach(x => { x.hidden = x.dataset.for !== mine; });
+
   // Другой язык предлагаем строкой сверху, не навязываем
   const bar = $('.suggest'), langs = $$('#langs a');
   if (!keep('site-lang')) {

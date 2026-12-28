@@ -77,3 +77,5 @@ textarea{width:100%;min-height:220px;margin-top:10px;background:var(--card);colo
 .three .pad{width:100%}.three{padding-bottom:110px}.three .phone{bottom:0;width:36%;inset-inline-end:24%}.three .watch{width:27%;inset-inline-end:-6px;bottom:20px}.pt.has{grid-template-columns:minmax(0,1fr);gap:16px}.steps{gap:26px}.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 18px}.tiles .dish{width:82%;margin-inline:auto}.end .row{gap:0}.end .row img{width:15%}}
 @media(max-width:360px){.top nav a:nth-child(2){display:none}}
 @media(max-width:480px){.top nav:lang(ru) a:nth-child(2){display:none}}
+.get{display:flex;flex-wrap:wrap;gap:0 24px;align-items:flex-start}.end .get{justify-content:center}.how{margin-top:10px;font-size:16px;line-height:1.4}.how a{color:inherit;text-underline-offset:3px}
+.droid{margin-top:56px;max-width:760px;scroll-margin-top:90px}.droid h2:not(:first-child){margin-top:40px;scroll-margin-top:90px}.droid :is(ol,ul){margin:18px 0;padding-inline-start:26px}.droid li{margin-block:8px}
