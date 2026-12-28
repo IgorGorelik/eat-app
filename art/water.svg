@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="sh" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#0d3a5a" stop-opacity="0.35"/><stop offset="1" stop-color="#0d3a5a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5DB8F0" stop-opacity="0.95"/><stop offset="0.25" stop-color="#C9ECFF" stop-opacity="0.9"/>
+      <stop offset="0.55" stop-color="#7CCBF5" stop-opacity="0.85"/><stop offset="1" stop-color="#2C86C9" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F7FD8"/><stop offset="0.35" stop-color="#7EB8FF"/><stop offset="1" stop-color="#174C9A"/></linearGradient>
+    <linearGradient id="label" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1B6FC2"/><stop offset="0.3" stop-color="#3D9BEB"/><stop offset="1" stop-color="#0F4C8F"/></linearGradient>
+    <linearGradient id="hi" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <ellipse cx="128" cy="230" rx="52" ry="9" fill="url(#sh)"/>
+  <!-- cap -->
+  <rect x="112" y="18" width="32" height="20" rx="4" fill="url(#cap)"/>
+  <g stroke="#123E7A" stroke-opacity="0.35" stroke-width="1.5"><path d="M118 20 V36"/><path d="M124 20 V36"/><path d="M130 20 V36"/><path d="M136 20 V36"/></g>
+  <rect x="108" y="38" width="40" height="5" rx="2" fill="#1F5CAE"/>
+  <!-- bottle: neck, shoulder, waist ribs, body -->
+  <path d="M114 43 L142 43 L142 54 C142 66 172 74 172 100 L172 128 C166 134 166 140 172 146 L172 210 C172 222 162 228 150 228 L106 228 C94 228 84 222 84 210 L84 146 C90 140 90 134 84 128 L84 100 C84 74 114 66 114 54 Z" fill="url(#body)"/>
+  <!-- label -->
+  <path d="M84 152 L172 152 L172 194 L84 194 Z" fill="url(#label)"/>
+  <path d="M100 174 C110 164 118 184 128 174 C138 164 146 184 156 174" stroke="#BFE6FF" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <!-- ribs -->
+  <path d="M86 132 C110 138 146 138 170 132" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2" fill="none"/>
+  <path d="M86 142 C110 148 146 148 170 142" stroke="#1E6FB5" stroke-opacity="0.35" stroke-width="2" fill="none"/>
+  <!-- water line and highlights -->
+  <path d="M90 92 C110 98 146 98 166 92" stroke="#ffffff" stroke-opacity="0.65" stroke-width="2" fill="none"/>
+  <path d="M100 86 L100 122" stroke="url(#hi)" stroke-width="9" stroke-linecap="round"/>
+  <path d="M100 200 L100 218" stroke="#fff" stroke-opacity="0.6" stroke-width="6" stroke-linecap="round"/>
+  <path d="M160 100 L160 124" stroke="#fff" stroke-opacity="0.3" stroke-width="3" stroke-linecap="round"/>
+</svg>

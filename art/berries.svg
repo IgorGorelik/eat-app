@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="sh" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#2a0a10" stop-opacity="0.42"/><stop offset="1" stop-color="#2a0a10" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sb" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#FF8A80"/><stop offset="0.4" stop-color="#E8303A"/><stop offset="0.85" stop-color="#B0141F"/><stop offset="1" stop-color="#7E0A14"/></radialGradient>
+    <radialGradient id="bb" cx="0.35" cy="0.3" r="0.75"><stop offset="0" stop-color="#8FA6E0"/><stop offset="0.45" stop-color="#3D4F9E"/><stop offset="1" stop-color="#1A2258"/></radialGradient>
+    <linearGradient id="lf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8CD45A"/><stop offset="1" stop-color="#2F7A22"/></linearGradient>
+    <radialGradient id="gl" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff" stop-opacity="0.8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="128" cy="204" rx="106" ry="14" fill="url(#sh)"/>
+  <!-- back strawberry -->
+  <g transform="translate(-14 -6) rotate(-22 96 120)">
+    <path d="M96 66 C130 62 150 86 146 116 C142 150 116 180 98 196 C78 180 50 150 46 118 C42 86 62 68 96 66 Z" fill="url(#sb)"/>
+    <g fill="#FCE58A"><ellipse cx="74" cy="104" rx="1.8" ry="2.8"/><ellipse cx="96" cy="96" rx="1.8" ry="2.8"/><ellipse cx="118" cy="104" rx="1.8" ry="2.8"/><ellipse cx="66" cy="128" rx="1.8" ry="2.8"/><ellipse cx="88" cy="124" rx="1.8" ry="2.8"/><ellipse cx="110" cy="126" rx="1.8" ry="2.8"/><ellipse cx="130" cy="122" rx="1.8" ry="2.8"/><ellipse cx="80" cy="150" rx="1.8" ry="2.8"/><ellipse cx="102" cy="150" rx="1.8" ry="2.8"/><ellipse cx="122" cy="146" rx="1.8" ry="2.8"/><ellipse cx="94" cy="172" rx="1.8" ry="2.8"/></g>
+    <ellipse cx="72" cy="98" rx="9" ry="14" transform="rotate(20 72 98)" fill="url(#gl)"/>
+    <path d="M96 74 L62 66 L80 60 L70 46 L92 56 L96 40 L104 56 L124 46 L114 62 L132 66 Z" fill="url(#lf)"/>
+    <path d="M96 58 L98 34" stroke="#3E8A28" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- front strawberry -->
+  <g transform="translate(86 34) rotate(16 96 120) scale(0.82)">
+    <path d="M96 66 C130 62 150 86 146 116 C142 150 116 180 98 196 C78 180 50 150 46 118 C42 86 62 68 96 66 Z" fill="url(#sb)"/>
+    <g fill="#FCE58A"><ellipse cx="74" cy="104" rx="1.8" ry="2.8"/><ellipse cx="96" cy="96" rx="1.8" ry="2.8"/><ellipse cx="118" cy="104" rx="1.8" ry="2.8"/><ellipse cx="66" cy="128" rx="1.8" ry="2.8"/><ellipse cx="88" cy="124" rx="1.8" ry="2.8"/><ellipse cx="110" cy="126" rx="1.8" ry="2.8"/><ellipse cx="130" cy="122" rx="1.8" ry="2.8"/><ellipse cx="80" cy="150" rx="1.8" ry="2.8"/><ellipse cx="102" cy="150" rx="1.8" ry="2.8"/><ellipse cx="122" cy="146" rx="1.8" ry="2.8"/><ellipse cx="94" cy="172" rx="1.8" ry="2.8"/></g>
+    <ellipse cx="72" cy="98" rx="9" ry="14" transform="rotate(20 72 98)" fill="url(#gl)"/>
+    <path d="M96 74 L62 66 L80 60 L70 46 L92 56 L96 40 L104 56 L124 46 L114 62 L132 66 Z" fill="url(#lf)"/>
+  </g>
+  <!-- blueberries -->
+  <g>
+    <circle cx="44" cy="186" r="17" fill="url(#bb)"/><circle cx="76" cy="192" r="16" fill="url(#bb)"/><circle cx="58" cy="162" r="15" fill="url(#bb)"/>
+    <circle cx="110" cy="196" r="15" fill="url(#bb)"/>
+    <g fill="#141A40"><path d="M44 178 l-4 -3 h8 z M44 178 l4 3 h-8 z"/><path d="M76 184 l-4 -3 h8 z M76 184 l4 3 h-8 z"/><path d="M58 155 l-4 -3 h8 z M58 155 l4 3 h-8 z"/><path d="M110 189 l-4 -3 h8 z M110 189 l4 3 h-8 z"/></g>
+    <g fill="url(#gl)" opacity="0.8"><ellipse cx="38" cy="180" rx="5" ry="4"/><ellipse cx="70" cy="186" rx="5" ry="4"/><ellipse cx="52" cy="156" rx="5" ry="4"/><ellipse cx="104" cy="190" rx="5" ry="4"/></g>
+  </g>
+</svg>

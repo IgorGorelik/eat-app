@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="sh" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#4a3500" stop-opacity="0.4"/><stop offset="1" stop-color="#4a3500" stop-opacity="0"/></radialGradient>
+    <linearGradient id="b" x1="0.2" y1="0" x2="0.5" y2="1"><stop offset="0" stop-color="#FFF19A"/><stop offset="0.35" stop-color="#FAD53A"/><stop offset="0.8" stop-color="#E9AE12"/><stop offset="1" stop-color="#C98A06"/></linearGradient>
+    <linearGradient id="bk" x1="0.2" y1="0" x2="0.5" y2="1"><stop offset="0" stop-color="#F6DC6A"/><stop offset="0.5" stop-color="#E7B51E"/><stop offset="1" stop-color="#B57A04"/></linearGradient>
+    <linearGradient id="st" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C9D35A"/><stop offset="1" stop-color="#7E8A24"/></linearGradient>
+  </defs>
+  <ellipse cx="140" cy="206" rx="104" ry="14" fill="url(#sh)"/>
+  <!-- back banana -->
+  <g transform="rotate(-16 76 62)">
+    <path d="M64 66 C70 150 150 196 216 152 L222 144 C168 156 104 128 84 60 Z" fill="url(#bk)"/>
+    <path d="M216 152 L228 142 L222 138 L214 146 Z" fill="#4A3210"/>
+  </g>
+  <!-- middle banana -->
+  <g transform="rotate(-2 76 62)">
+    <path d="M64 66 C70 150 150 196 216 152 L222 144 C168 156 104 128 84 60 Z" fill="url(#b)"/>
+    <path d="M80 70 C96 132 150 164 212 150" stroke="#FFF7C4" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.8"/>
+    <path d="M216 152 L228 142 L222 138 L214 146 Z" fill="#4A3210"/>
+  </g>
+  <!-- front banana -->
+  <g transform="translate(-4 10) rotate(12 76 62)">
+    <path d="M64 66 C70 150 150 196 216 152 L222 144 C168 156 104 128 84 60 Z" fill="url(#b)"/>
+    <path d="M72 74 C84 140 144 176 206 156" stroke="#C98A06" stroke-width="2" fill="none" opacity="0.55"/>
+    <path d="M84 72 C100 128 150 158 212 148" stroke="#FFFBD8" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.85"/>
+    <path d="M216 152 L228 142 L222 138 L214 146 Z" fill="#4A3210"/>
+  </g>
+  <!-- stems joined in a crown -->
+  <path d="M62 70 C58 54 62 40 70 34 L86 40 C80 48 80 58 86 66 Z" fill="url(#st)"/>
+  <path d="M66 36 L88 42 L90 34 L70 28 Z" fill="#5E4A1A"/>
+  <path d="M68 44 C66 52 68 60 72 66" stroke="#E6EC9A" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.8"/>
+</svg>

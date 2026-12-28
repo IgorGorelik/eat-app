@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="sh" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#2a0a06" stop-opacity="0.42"/><stop offset="1" stop-color="#2a0a06" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gl" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff" stop-opacity="0.75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="red" cx="0.33" cy="0.3" r="0.85"><stop offset="0" stop-color="#FF9A86"/><stop offset="0.3" stop-color="#E8322A"/><stop offset="0.8" stop-color="#A3121A"/><stop offset="1" stop-color="#5E0810"/></radialGradient>
+    <radialGradient id="grn" cx="0.33" cy="0.3" r="0.85"><stop offset="0" stop-color="#F2FFB0"/><stop offset="0.35" stop-color="#A8DC48"/><stop offset="0.8" stop-color="#5EA41C"/><stop offset="1" stop-color="#2E6A0E"/></radialGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7CC14A"/><stop offset="1" stop-color="#2F6A18"/></linearGradient>
+  </defs>
+  <ellipse cx="128" cy="206" rx="104" ry="15" fill="url(#sh)"/>
+  <path d="M168 76.80000000000001 C186.0 61.2 229.2 63.0 228.0 114.0 C226.8 157.2 204.0 178.8 183.0 176.4 C174.0 175.2 162.0 175.2 153.0 176.4 C132.0 178.8 109.2 157.2 108.0 114.0 C106.8 63.0 150.0 61.2 168 76.80000000000001 Z" fill="url(#grn)"/>
+  <path d="M157.2 73.19999999999999 C163.2 80.4 172.8 80.4 180.0 73.19999999999999" stroke="#3E6A12" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+  <ellipse cx="139.2" cy="100.8" rx="12.0" ry="20.400000000000002" transform="rotate(25 139.2 100.8)" fill="url(#gl)"/>
+  <path d="M168 76.80000000000001 C168 63.0 171.6 54.0 176.4 48.0" stroke="#5A3A1A" stroke-width="4.8" fill="none" stroke-linecap="round"/>
+  <path d="M178 50 C192 36 214 34 228 42 C216 56 196 60 178 50 Z" fill="url(#leaf)"/><path d="M180 50 C196 46 210 44 224 43" stroke="#C9EE9A" stroke-width="1.2" fill="none"/>
+  <path d="M92 101.36 C110.6 85.24000000000001 155.24 87.1 154.0 139.8 C152.76 184.44 129.2 206.76 107.5 204.28 C98.2 203.04 85.8 203.04 76.5 204.28 C54.800000000000004 206.76 31.240000000000002 184.44 30.0 139.8 C28.759999999999998 87.1 73.4 85.24000000000001 92 101.36 Z" fill="url(#red)"/>
+  <path d="M80.84 97.64 C87.04 105.08 96.96 105.08 104.4 97.64" stroke="#6E0A10" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+  <ellipse cx="62.24" cy="126.16" rx="12.4" ry="21.080000000000002" transform="rotate(25 62.24 126.16)" fill="url(#gl)"/>
+  <path d="M92 101.36 C92 87.1 95.72 77.8 100.68 71.60000000000001" stroke="#5A3A1A" stroke-width="5.0" fill="none" stroke-linecap="round"/>
+</svg>

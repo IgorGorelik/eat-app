@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="sh" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#2a1a10" stop-opacity="0.4"/><stop offset="1" stop-color="#2a1a10" stop-opacity="0"/></radialGradient>
+    <linearGradient id="tray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F7FA"/><stop offset="1" stop-color="#B9C6D3"/></linearGradient>
+    <linearGradient id="trayIn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#AEBCCB"/><stop offset="1" stop-color="#DCE4EC"/></linearGradient>
+    <radialGradient id="meat" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#FFE0D2"/><stop offset="0.4" stop-color="#F7AE94"/><stop offset="0.85" stop-color="#DA7E66"/><stop offset="1" stop-color="#B8604C"/></radialGradient>
+    <linearGradient id="bone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFBF2"/><stop offset="1" stop-color="#CFC0A6"/></linearGradient>
+    <radialGradient id="gl" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff" stop-opacity="0.85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="128" cy="206" rx="112" ry="13" fill="url(#sh)"/>
+  <!-- foam tray -->
+  <path d="M14 132 Q14 122 24 122 L232 122 Q242 122 242 132 L232 196 Q230 204 222 204 L34 204 Q26 204 24 196 Z" fill="url(#tray)"/>
+  <path d="M30 134 L226 134 L216 190 L40 190 Z" fill="url(#trayIn)"/>
+  <path d="M22 124 L234 124" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <!-- drumstick (back) -->
+  <g transform="translate(18 -30) rotate(-8 120 150)">
+    <path d="M28 146 C24 110 60 92 90 102 C112 110 122 126 136 136 L170 146 L166 164 L130 160 C114 172 96 186 68 184 C44 182 30 168 28 146 Z" fill="url(#meat)"/>
+    <path d="M166 142 L190 146 L188 162 L164 164 Z" fill="url(#bone)"/>
+    <circle cx="194" cy="144" r="10" fill="url(#bone)"/><circle cx="192" cy="160" r="9.5" fill="url(#bone)"/>
+    <ellipse cx="60" cy="120" rx="20" ry="9" transform="rotate(-18 60 120)" fill="url(#gl)"/>
+    <path d="M44 162 C60 176 96 176 124 158" stroke="#C26A54" stroke-width="2" fill="none" opacity="0.45"/>
+  </g>
+  <!-- drumstick (front) -->
+  <g transform="translate(2 12) rotate(6 120 150)">
+    <path d="M28 146 C24 110 60 92 90 102 C112 110 122 126 136 136 L170 146 L166 164 L130 160 C114 172 96 186 68 184 C44 182 30 168 28 146 Z" fill="url(#meat)"/>
+    <path d="M166 142 L190 146 L188 162 L164 164 Z" fill="url(#bone)"/>
+    <circle cx="194" cy="144" r="10" fill="url(#bone)"/><circle cx="192" cy="160" r="9.5" fill="url(#bone)"/>
+    <ellipse cx="60" cy="120" rx="20" ry="9" transform="rotate(-18 60 120)" fill="url(#gl)"/>
+    <path d="M44 162 C60 176 96 176 124 158" stroke="#C26A54" stroke-width="2" fill="none" opacity="0.45"/>
+  </g>
+  <!-- tray front lip -->
+  <path d="M24 192 L232 192 L230 200 Q228 206 220 206 L36 206 Q28 206 26 200 Z" fill="#C3CEDA"/>
+  <path d="M28 193 L228 193" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+</svg>

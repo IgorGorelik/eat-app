@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="sh" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#2a2010" stop-opacity="0.4"/><stop offset="1" stop-color="#2a2010" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bowl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5D8FC9"/><stop offset="0.35" stop-color="#3C6FB0"/><stop offset="1" stop-color="#1F437A"/></linearGradient>
+    <linearGradient id="inner" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A528C"/><stop offset="1" stop-color="#5D8FC9"/></linearGradient>
+    <radialGradient id="pile" cx="0.4" cy="0.3" r="0.8"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.6" stop-color="#F3EEE2"/><stop offset="1" stop-color="#D6CDB8"/></radialGradient>
+    <linearGradient id="grain" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E2D9C6"/></linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <ellipse cx="128" cy="204" rx="96" ry="13" fill="url(#sh)"/>
+  <!-- bowl back rim inner -->
+  <ellipse cx="128" cy="116" rx="100" ry="26" fill="url(#inner)"/>
+  <!-- rice heap -->
+  <path d="M36 118 C44 84 84 62 128 62 C172 62 212 84 220 118 C190 134 66 134 36 118 Z" fill="url(#pile)"/>
+  <g fill="url(#grain)" stroke="#CFC4AC" stroke-width="0.8">
+    <ellipse cx="96" cy="80" rx="6" ry="2.6" transform="rotate(-20 96 80)"/><ellipse cx="130" cy="72" rx="6" ry="2.6" transform="rotate(15 130 72)"/><ellipse cx="160" cy="84" rx="6" ry="2.6" transform="rotate(-35 160 84)"/>
+    <ellipse cx="76" cy="100" rx="6" ry="2.6" transform="rotate(25 76 100)"/><ellipse cx="114" cy="96" rx="6" ry="2.6" transform="rotate(-10 114 96)"/><ellipse cx="146" cy="100" rx="6" ry="2.6" transform="rotate(40 146 100)"/>
+    <ellipse cx="184" cy="104" rx="6" ry="2.6" transform="rotate(-15 184 104)"/><ellipse cx="58" cy="114" rx="6" ry="2.6" transform="rotate(5 58 114)"/><ellipse cx="200" cy="116" rx="6" ry="2.6" transform="rotate(30 200 116)"/>
+    <ellipse cx="128" cy="116" rx="6" ry="2.6" transform="rotate(-30 128 116)"/><ellipse cx="96" cy="118" rx="6" ry="2.6" transform="rotate(12 96 118)"/><ellipse cx="166" cy="120" rx="6" ry="2.6" transform="rotate(-5 166 120)"/>
+  </g>
+  <!-- bowl body -->
+  <path d="M28 116 C40 128 216 128 228 116 C228 160 196 196 152 200 L104 200 C60 196 28 160 28 116 Z" fill="url(#bowl)"/>
+  <path d="M28 116 C40 130 216 130 228 116" stroke="#9EC2EC" stroke-width="3" fill="none"/>
+  <path d="M96 198 L160 198 L156 208 L100 208 Z" fill="#1A3868"/>
+  <path d="M46 134 C52 160 72 180 96 190" stroke="url(#gloss)" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M44 132 C54 162 76 182 100 190" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.35"/>
+  <!-- simple wave decoration -->
+  <path d="M70 160 q10 -8 20 0 q10 8 20 0 q10 -8 20 0 q10 8 20 0 q10 -8 20 0" stroke="#A9C8EE" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.8"/>
+</svg>

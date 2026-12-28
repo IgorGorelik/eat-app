@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="sh" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#1e3a14" stop-opacity="0.4"/><stop offset="1" stop-color="#1e3a14" stop-opacity="0"/></radialGradient>
+    <linearGradient id="boxF" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5FBF62"/><stop offset="1" stop-color="#2A7E35"/></linearGradient>
+    <linearGradient id="boxS" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22682C"/><stop offset="1" stop-color="#174A1F"/></linearGradient>
+    <linearGradient id="boxT" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9BE09A"/><stop offset="1" stop-color="#5DAE5F"/></linearGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E9EDF2"/><stop offset="0.25" stop-color="#FFFFFF"/><stop offset="0.7" stop-color="#DCE2E9"/><stop offset="1" stop-color="#A4AFBD"/></linearGradient>
+    <radialGradient id="tea" cx="0.4" cy="0.4" r="0.7"><stop offset="0" stop-color="#F0A63E"/><stop offset="0.6" stop-color="#B8601A"/><stop offset="1" stop-color="#7A3608"/></radialGradient>
+    <linearGradient id="tag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE27A"/><stop offset="1" stop-color="#E0A21C"/></linearGradient>
+    <radialGradient id="gl" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff" stop-opacity="0.85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="132" cy="212" rx="106" ry="16" fill="url(#sh)"/>
+  <!-- box behind -->
+  <path d="M104 52 L196 52 L224 40 L132 40 Z" fill="url(#boxT)"/>
+  <path d="M196 52 L224 40 L224 170 L196 182 Z" fill="url(#boxS)"/>
+  <path d="M104 52 L196 52 L196 182 L104 182 Z" fill="url(#boxF)"/>
+  <path d="M168 66 C188 70 192 92 176 106 C160 96 156 78 168 66 Z" fill="#CFF3C4"/>
+  <path d="M168 68 C172 82 174 92 176 104" stroke="#3D8F42" stroke-width="2" fill="none"/>
+  <path d="M196 52 L196 182" stroke="#fff" stroke-opacity="0.5" stroke-width="1.5"/>
+  <path d="M108 56 L108 120" stroke="#fff" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round"/>
+  <!-- saucer -->
+  <ellipse cx="104" cy="200" rx="80" ry="18" fill="#97A3B2"/>
+  <ellipse cx="104" cy="196" rx="80" ry="16" fill="#F4F7FA"/>
+  <!-- handle -->
+  <path d="M150 128 C182 124 186 166 150 172" stroke="#A4AFBD" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M150 128 C178 126 180 162 150 168" stroke="#EEF2F6" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- cup -->
+  <path d="M44 114 L164 114 C164 162 148 194 104 196 C60 194 44 162 44 114 Z" fill="url(#cup)"/>
+  <ellipse cx="104" cy="114" rx="60" ry="15" fill="#DCE2E9"/>
+  <ellipse cx="104" cy="115" rx="54" ry="11.5" fill="url(#tea)"/>
+  <ellipse cx="86" cy="112" rx="16" ry="3.5" fill="#FFD79A" opacity="0.55"/>
+  <ellipse cx="64" cy="146" rx="8" ry="22" transform="rotate(-8 64 146)" fill="url(#gl)"/>
+  <!-- tea bag string and tag -->
+  <path d="M124 114 C134 104 146 108 148 118 C150 132 140 140 138 152" stroke="#F4EFE6" stroke-width="2" fill="none"/>
+  <path d="M138 150 L126 154 L132 180 L152 174 L146 148 Z" fill="url(#tag)"/>
+  <path d="M136 162 L144 160" stroke="#B57A0C" stroke-width="2" stroke-linecap="round"/>
+  <path d="M130 158 L140 155" stroke="#fff" stroke-width="1.5" opacity="0.7"/>
+</svg>
