@@ -25,6 +25,18 @@
   }
   langs.forEach(a => a.addEventListener('click', () => { keep('site-lang', a.lang); if (location.hash && !/^#g\d/.test(location.hash)) a.hash = location.hash; }));
 
+  // Меню закрывается, когда пункт ведёт на эту же страницу
+  $$('#menu a').forEach(a => a.addEventListener('click', () => $('#menu').hidePopover?.()));
+
+  // Праздники языка и страны посетителя: FestiveKit. В обычный день ничего нет, кнопки тоже.
+  addEventListener('DOMContentLoaded', () => {
+    const hero = $('.hero'); if (!window.Festive || !hero) return;
+    const fest = Festive.start({ hero, caps: '.pill,.soonpill', words: 'h1,.say>p,.sum,.how', dark: true, holiday: new URLSearchParams(location.search).get('holiday') || undefined });
+    if (!fest.holiday) return;
+    const all = ['.top nav', '#menu'].map(s => { const b = document.createElement('button'); b.type = 'button'; b.className = 'fest'; b.setAttribute('role', 'switch'); b.textContent = fest.label; b.onclick = () => { fest.toggle(); show(); }; $(s).append(b); return b; });
+    const show = () => { hero.classList.toggle('lit', fest.on); all.forEach(b => b.setAttribute('aria-checked', fest.on)); }; show();
+  });
+
   // Тарелка и день
   const days = $$('.days button');
   if (days.length) {
@@ -67,9 +79,11 @@
       chaps.forEach(x => { x.classList.toggle('on', x === c); if (later) x === c ? x.removeAttribute('hidden') : x.setAttribute('hidden', 'until-found'); });
       toc.forEach(a => c && a.hash.slice(1) === c.id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
     };
+    let ready = false;
     const go = () => {
       const x = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1))), c = x && x.closest('.chap');
-      clear(); open(c || null);
+      clear(); if (x && x.id === 'more') { if (!ready) open(null); ready = true; return x.scrollIntoView(); }
+      ready = true; open(c || null);
       c && c !== x && !x.matches('h2') ? x.scrollIntoView({ behavior: 'instant', block: 'start' }) : scrollTo({ top: 0, behavior: 'instant' });
     };
     const points = chaps.flatMap(c => $$('.pt', c).map(s => ({ id: s.id, where: $('h2', c).textContent, head: ($('h3', s) || $('h2', c)).textContent, body: $$('p,li', $('.tx', s)).map(p => p.textContent).join(' ') })));
