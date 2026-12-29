@@ -31,10 +31,10 @@
   // Праздники языка и страны посетителя: FestiveKit. В обычный день ничего нет, кнопки тоже.
   addEventListener('DOMContentLoaded', () => {
     const hero = $('.hero'); if (!window.Festive || !hero) return;
-    const fest = Festive.start({ hero, caps: '.pill,.soonpill', words: 'h1,.say>p,.sum,.how', dark: true, holiday: new URLSearchParams(location.search).get('holiday') || undefined });
+    const fest = Festive.start({ hero, caps: '.pill,.soonpill', words: 'h1,.say>p,.sum,.how', dark: true, page: 'main > section:not(.hero) > .in, .others > *, .foot > .in', holiday: new URLSearchParams(location.search).get('holiday') || undefined });
     if (!fest.holiday) return;
     const all = ['.top nav', '#menu'].map(s => { const b = document.createElement('button'); b.type = 'button'; b.className = 'fest'; b.setAttribute('role', 'switch'); b.textContent = fest.label; b.onclick = () => { fest.toggle(); show(); }; $(s).append(b); return b; });
-    const show = () => { hero.classList.toggle('lit', fest.on); all.forEach(b => b.setAttribute('aria-checked', fest.on)); }; show();
+    const show = () => { root.classList.toggle('lit', fest.on); all.forEach(b => b.setAttribute('aria-checked', fest.on)); }; show();
   });
 
   // Тарелка и день
